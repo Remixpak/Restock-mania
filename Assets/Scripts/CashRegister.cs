@@ -8,6 +8,7 @@ public class CashRegister : MonoBehaviour
     [SerializeField] private GameObject ObjectRecived;//producto entregado
     private Client currentClient;//cliente actual
     private GameObject clientRequiredObj;//objeto que requiere
+    
 
     void Update()
     {
